@@ -1,0 +1,52 @@
+# Ambientes virtuais
+.venv/
+venv/
+env/
+ENV/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribuição / empacotamento
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Banco de dados (mantenha estrutura mas não os dados)
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+database/backups/*
+
+# Mantém as pastas vazias no repositório
+!database/.gitkeep
+!database/backups/.gitkeep
+!exports/.gitkeep
+
+# Exportações geradas em runtime
+exports/*.xlsx
+exports/*.pdf
+exports/*.csv
+
+# IDEs e editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Variáveis de ambiente
+.env
+.env.local
